@@ -1,0 +1,5 @@
+setup,cold,layers,input,output,load_s,first_s,client_s
+isolated,1,16,125,34,4.7382,97.1822,130.5725
+isolated,0,16,125,34,0,1.1294,3.5415
+production,1,16,125,34,6.611,9.0214,25.0987
+production,0,16,125,34,0,3.181,7.2817

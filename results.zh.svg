@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="490" viewBox="0 0 1120 490" role="img">
+<title>量化预算与同题实答</title>
+<rect width="1120" height="490" rx="16" fill="#f5f8f6"/>
+<g font-family="Inter,Arial,Microsoft YaHei,PingFang SC,sans-serif">
+<text x="36" y="48" fill="#132f38" font-size="25" font-weight="700" text-anchor="start">每增加一档精度，损失下降多少？</text>
+<text x="36" y="83" fill="#43616b" font-size="17" font-weight="400" text-anchor="start">196 题固定前文  ·  平均负对数损失，越低越好</text>
+<line x1="640" y1="31" x2="640" y2="451" stroke="#c4d3d2" stroke-width="1"/>
+<text x="72" y="127.0" fill="#43616b" font-size="16" font-weight="400" text-anchor="end">1.1</text>
+<line x1="89" y1="121.0" x2="596" y2="121.0" stroke="#c4d3d2" stroke-width="1"/>
+<text x="72" y="203.5" fill="#43616b" font-size="16" font-weight="400" text-anchor="end">1.0</text>
+<line x1="89" y1="197.5" x2="596" y2="197.5" stroke="#c4d3d2" stroke-width="1"/>
+<text x="72" y="280.0" fill="#43616b" font-size="16" font-weight="400" text-anchor="end">0.9</text>
+<line x1="89" y1="274.0" x2="596" y2="274.0" stroke="#c4d3d2" stroke-width="1"/>
+<text x="72" y="356.5" fill="#43616b" font-size="16" font-weight="400" text-anchor="end">0.8</text>
+<line x1="89" y1="350.5" x2="596" y2="350.5" stroke="#c4d3d2" stroke-width="1"/>
+<line x1="89" y1="361.58" x2="596" y2="361.58" stroke="#43616b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="94" y="384.58" fill="#43616b" font-size="16" font-weight="400" text-anchor="start">BF16  0.78552</text>
+<line x1="121.34" y1="148.15" x2="257.0" y2="264.87" stroke="#007469" stroke-width="3.5"/>
+<line x1="257.0" y1="264.87" x2="413.0" y2="308.44" stroke="#007469" stroke-width="3.5"/>
+<line x1="413.0" y1="308.44" x2="554.45" y2="313.9" stroke="#007469" stroke-width="3.5"/>
+<circle cx="121.34" cy="148.15" r="7" fill="#ad440f" stroke="#fff" stroke-width="2"/>
+<text x="121.34" y="138.15" fill="#ad440f" font-size="17" font-weight="700" text-anchor="middle">1.06452</text>
+<text x="121.34" y="414" fill="#132f38" font-size="17" font-weight="700" text-anchor="middle">Q3</text>
+<text x="121.34" y="442" fill="#43616b" font-size="16" font-weight="400" text-anchor="middle">6.034 GiB</text>
+<circle cx="257.0" cy="264.87" r="7" fill="#007469" stroke="#fff" stroke-width="2"/>
+<text x="284.0" y="245.87" fill="#007469" font-size="17" font-weight="700" text-anchor="middle">0.91194</text>
+<text x="257.0" y="414" fill="#132f38" font-size="17" font-weight="700" text-anchor="middle">第一档</text>
+<text x="257.0" y="442" fill="#43616b" font-size="16" font-weight="400" text-anchor="middle">6.273 GiB</text>
+<circle cx="413.0" cy="308.44" r="7" fill="#007469" stroke="#fff" stroke-width="2"/>
+<text x="413.0" y="289.44" fill="#007469" font-size="17" font-weight="700" text-anchor="middle">0.85499</text>
+<text x="413.0" y="414" fill="#132f38" font-size="17" font-weight="700" text-anchor="middle">第二档</text>
+<text x="413.0" y="442" fill="#43616b" font-size="16" font-weight="400" text-anchor="middle">6.548 GiB</text>
+<circle cx="554.45" cy="313.9" r="7" fill="#007469" stroke="#fff" stroke-width="2"/>
+<text x="554.45" y="294.9" fill="#007469" font-size="17" font-weight="700" text-anchor="middle">0.84784</text>
+<text x="554.45" y="414" fill="#132f38" font-size="17" font-weight="700" text-anchor="middle">Mix291</text>
+<text x="554.45" y="442" fill="#43616b" font-size="16" font-weight="400" text-anchor="middle">6.797 GiB</text>
+<text x="679" y="48" fill="#132f38" font-size="25" font-weight="700" text-anchor="start">再看完整回答</text>
+<text x="679" y="83" fill="#43616b" font-size="17" font-weight="400" text-anchor="start">200 道同题盲评  ·  良好及以上</text>
+<text x="679" y="133" fill="#132f38" font-size="19" font-weight="700" text-anchor="start">Q3</text>
+<text x="1077" y="133" fill="#ad440f" font-size="20" font-weight="700" text-anchor="end">115/200   57.5%</text>
+<rect x="679" y="147" width="398" height="22" rx="4" fill="#e0e9e6"/>
+<rect x="679" y="147" width="228.85" height="22" rx="4" fill="#ad440f"/>
+<text x="679" y="231" fill="#132f38" font-size="19" font-weight="700" text-anchor="start">Mix291</text>
+<text x="1077" y="231" fill="#007469" font-size="20" font-weight="700" text-anchor="end">140/200   70.0%</text>
+<rect x="679" y="245" width="398" height="22" rx="4" fill="#e0e9e6"/>
+<rect x="679" y="245" width="278.6" height="22" rx="4" fill="#007469"/>
+<text x="679" y="338" fill="#007469" font-size="25" font-weight="700" text-anchor="start">+12.5 个百分点</text>
+<text x="679" y="370" fill="#43616b" font-size="17" font-weight="400" text-anchor="start">配对 95% 区间   +3.5 至 +21.5 个百分点</text>
+<text x="679" y="414" fill="#43616b" font-size="16" font-weight="400" text-anchor="start">同一 14.51B 学生，两种量化方案。</text>
+<text x="679" y="442" fill="#43616b" font-size="16" font-weight="400" text-anchor="start">单次 AI 盲评，有 100 题参与过选档。</text>
+</g></svg>
