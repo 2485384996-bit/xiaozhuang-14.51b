@@ -1,6 +1,6 @@
 # Xiaozhuang 14.51B · PureKD Mix291
 
-[中文](README.md) · [Technical report](REPORT.en.md) · [Experiment index](EXPERIMENTS.md) · [Tensor manifest](tensors.csv) · [Recompute results](recompute.py)
+[中文](README.md) · [Technical report](REPORT.en.md) · [Experiment index](EXPERIMENTS.md) · [Tensor manifest](tensors.csv) · [Recompute results](recompute.py) · [Interactive expert map](https://2485384996-bit.github.io/xiaozhuang-14.51b/en/) · [Hugging Face](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF)
 
 **A 6.797 GiB GGUF for Chinese character dialogue, distilled from a specialized 35B teacher.** Xiaozhuang reads a memory, a scene, the other speaker's line and a short situation analysis. The model writes a character note and a spoken reply. Only the reply belongs in the conversation. Memory retrieval and message delivery are external to the model.
 
@@ -39,9 +39,7 @@ The clearest gain was within the same 14.51B model. On 200 matched prompts using
 
 ## Download and run
 
-<!-- WEIGHT-LINK -->
-**Availability**　This repository contains the method, reproducibility files and GGUF fingerprint. A verified weights URL is pending.
-<!-- /WEIGHT-LINK -->
+[Hugging Face](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF) · [Download Mix291 · GGUF · 6.797 GiB](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF/resolve/a9929916df2bb81b611108eaa940c08e18e6ba8a/Xiaozhuang-14.51B-PureKD-Mix291-89f3b3cefa.gguf) · [Release files · mix291](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF/tree/mix291) · [SHA-256](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF/blob/a9929916df2bb81b611108eaa940c08e18e6ba8a/WEIGHTS.sha256)
 
 | File | Purpose |
 |---|---|

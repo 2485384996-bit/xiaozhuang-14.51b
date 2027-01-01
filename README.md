@@ -1,6 +1,6 @@
 # 小庄 14.51B · PureKD Mix291
 
-[English](README.en.md) · [完整技术报告](REPORT.md) · [实验索引](EXPERIMENTS.md) · [逐张量清单](tensors.csv) · [复算](recompute.py)
+[English](README.en.md) · [完整技术报告](REPORT.md) · [实验索引](EXPERIMENTS.md) · [逐张量清单](tensors.csv) · [复算](recompute.py) · [逐层专家图与模型下载](https://2485384996-bit.github.io/xiaozhuang-14.51b/) · [权重与模型卡](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF)
 
 **把 35B 角色模型的判断和口吻，装进一份 6.797 GiB 的 GGUF。** 小庄读入一段记忆、眼前的场景、对方发言和当轮分析，先写角色的心理，再写她愿意说出口的话。应用只展示后一段。模型本身不检索记忆，也不发送消息。
 
@@ -37,9 +37,7 @@
 
 ## 下载和运行
 
-<!-- WEIGHT-LINK -->
-**发布状态**　这里提供方法、代码、复算数据和 GGUF 指纹。权重托管地址尚未核验。
-<!-- /WEIGHT-LINK -->
+[Hugging Face](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF) · [下载 Mix291 · GGUF · 6.797 GiB](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF/resolve/a9929916df2bb81b611108eaa940c08e18e6ba8a/Xiaozhuang-14.51B-PureKD-Mix291-89f3b3cefa.gguf) · [版本文件 · mix291](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF/tree/mix291) · [SHA-256](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF/blob/a9929916df2bb81b611108eaa940c08e18e6ba8a/WEIGHTS.sha256)
 
 | 文件 | 内容 |
 |---|---|
