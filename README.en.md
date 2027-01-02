@@ -1,6 +1,6 @@
 # Xiaozhuang 14.51B · PureKD Mix291
 
-[中文](README.md) · [Technical report](REPORT.en.md) · [Experiment index](EXPERIMENTS.md) · [Tensor manifest](tensors.csv) · [Recompute results](recompute.py) · [Interactive expert map](https://2485384996-bit.github.io/xiaozhuang-14.51b/en/) · [Hugging Face](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF)
+[中文](README.md) · [Technical report](REPORT.en.md) · [Experiment index](EXPERIMENTS.md) · [Tensor manifest](tensors.csv) · [Recompute results](recompute.py) · [Interactive expert map](https://2485384996-bit.github.io/xiaozhuang-14.51b/en/) · [Hugging Face](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF) · [Download and compare checkpoints](CHECKPOINTS.md)
 
 **A 6.797 GiB GGUF for Chinese character dialogue, distilled from a specialized 35B teacher.** Xiaozhuang reads a memory, a scene, the other speaker's line and a short situation analysis. The model writes a character note and a spoken reply. Only the reply belongs in the conversation. Memory retrieval and message delivery are external to the model.
 

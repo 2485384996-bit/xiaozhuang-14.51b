@@ -1,0 +1,903 @@
+{
+  "huggingface": {
+    "mix291": {
+      "url": "https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF",
+      "public": true,
+      "tag": "mix291",
+      "commit": "a9929916df2bb81b611108eaa940c08e18e6ba8a",
+      "files": [
+        {
+          "file": "run_gguf.py",
+          "bytes": 3251,
+          "sha256": "85018c4ae26aa409b46b505e9270b9290ea3f9393f1ee9cc367b19c0819f1bde"
+        },
+        {
+          "file": "verify_gguf.py",
+          "bytes": 4629,
+          "sha256": "af6c0e172392428cbf4e6abf75fe9ce7ed1d26d47f08c4509ff348e15aa81596"
+        },
+        {
+          "file": "tensors.csv",
+          "bytes": 87563,
+          "sha256": "cf9bc5f947c9a57e9f08a101b32fca66903d2d07eda9c62053e86ef3f4ca42bd"
+        },
+        {
+          "file": "prompt.json",
+          "bytes": 703,
+          "sha256": "523404cf159927a86531fc7c68c070c689fbb74028a192f960611bd7435b1aa8"
+        },
+        {
+          "file": "examples.json",
+          "bytes": 1706,
+          "sha256": "948f7e5b5a4546039329bee41006687f5c6facaa35a43361a488f3c0b081f1a3"
+        },
+        {
+          "file": "LICENSE",
+          "bytes": 11343,
+          "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32"
+        },
+        {
+          "file": "NOTICE.md",
+          "bytes": 2625,
+          "sha256": "a8ae029f844cf347837e38ad18047c793a49838b4f8720267195207abb0a14e0"
+        },
+        {
+          "file": "WEIGHTS.sha256",
+          "bytes": 114,
+          "sha256": "d58635fa3fe0a82c87e7745d48428e850d4acde644942c506640c763fb5859d9"
+        },
+        {
+          "file": "README.md",
+          "bytes": 14729,
+          "sha256": "1f65225df14186f0b2f0d8dc88b72f4ea2e8872107715531806275fd04bb5990"
+        },
+        {
+          "file": "Xiaozhuang-14.51B-PureKD-Mix291-89f3b3cefa.gguf",
+          "bytes": 7297755424,
+          "sha256": "89f3b3cefa77588c28535ed75bf62a48cfbaff9cc549689aecd102606f1d59c3"
+        }
+      ]
+    },
+    "35b": {
+      "url": "https://huggingface.co/lougic/Xiaozhuang-35B-DPO224-LoRA",
+      "public": true,
+      "tag": "dpo224",
+      "commit": "b46ae88d7cb19e6531f7e7500649209b7f79c64c",
+      "files": [
+        {
+          "file": "dialogue.py",
+          "bytes": 3266,
+          "sha256": "24e8e2b5c32d318d110564e2d6b5f584939fc516af244517a2ae781ba6cfdf4f"
+        },
+        {
+          "file": "sampling.csv",
+          "bytes": 391,
+          "sha256": "031670771329f70623b9601c115f3617d48575aa6ea8d7b69c6118f29e7a69c6"
+        },
+        {
+          "file": "training.csv",
+          "bytes": 168392,
+          "sha256": "774115eaa65e93759405cb7d3f294a1a65a599f4539840b479feee78ea78d779"
+        },
+        {
+          "file": "examples.json",
+          "bytes": 1427,
+          "sha256": "69006d75bd29cfe3e7c241bac2f11131635d2d3af60e77002f084284c68e399f"
+        },
+        {
+          "file": "prompt.json",
+          "bytes": 703,
+          "sha256": "523404cf159927a86531fc7c68c070c689fbb74028a192f960611bd7435b1aa8"
+        },
+        {
+          "file": "recompute.py",
+          "bytes": 1869,
+          "sha256": "8717b982db9a57198b820b065fac88bfaf847766979c7a929b996c55cd46f021"
+        },
+        {
+          "file": "BASE_LICENSE.txt",
+          "bytes": 11343,
+          "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32"
+        },
+        {
+          "file": "WEIGHTS.sha256",
+          "bytes": 263,
+          "sha256": "00b45cc7bf87e73632f3eaa2d82ff2625ff3f7721babebb67026552fc096477d"
+        },
+        {
+          "file": "adapter_config.json",
+          "bytes": 1209,
+          "sha256": "fe0679802b80c8a0e88f8ed4cb7f51927ee9d07f57ef4faca49053a002192415"
+        },
+        {
+          "file": "README.md",
+          "bytes": 14259,
+          "sha256": "60bb6e3c7ca68ad05744b0c0db13b1e3bf4710a7eb85e3dd09cd7d211cb50787"
+        },
+        {
+          "file": "adapter_model.safetensors",
+          "bytes": 228101568,
+          "sha256": "d57891916043d7d811677c4216d742b8b7193e2efabe5794ae60f7072fa5b954"
+        },
+        {
+          "file": "xz224-r64-f16.gguf",
+          "bytes": 114050752,
+          "sha256": "1e70faf5ab884671038d5e0e2042f58dc6a988cae62f5ecacd24b1d9d660efbd"
+        }
+      ]
+    },
+    "8b": {
+      "url": "https://huggingface.co/lougic/Xiaozhuang-8B-Writer-LoRA-v8",
+      "public": true,
+      "tag": "xz8b-v8",
+      "commit": "198330a1db109edd7124af9cb1cbaf10582df6b5",
+      "files": [
+        {
+          "file": "write.py",
+          "bytes": 2679,
+          "sha256": "025ff98808d48a06b8109ff99b4ff4ceee6d05ed237a52cbbfefdbd11225dd16"
+        },
+        {
+          "file": "recompute.py",
+          "bytes": 1868,
+          "sha256": "9a66d8d04edc5f649f89b7de892d312250197516a8888650c57325f568d70a55"
+        },
+        {
+          "file": "round5.csv",
+          "bytes": 6306,
+          "sha256": "0c9641197f2653143ea0497a9dfa1996c00bbe0d1eabd652019bcf7e4a67d4dd"
+        },
+        {
+          "file": "ARCHIVE.sha256",
+          "bytes": 898,
+          "sha256": "f5ec22a127d7ea48a18d08fdf07d7050822ab1f035c6f4014bde355ce757ffa5"
+        },
+        {
+          "file": "BASE_LICENSE.txt",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "file": "WEIGHTS.sha256",
+          "bytes": 862,
+          "sha256": "f0e0b5dfff6a5b950da98c1541bf00c056436875fa147ca8263db81f99762697"
+        },
+        {
+          "file": "adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "README.md",
+          "bytes": 11646,
+          "sha256": "53d74e8c81b32b9e09602cbaa682c083e75fecbadf7de5ebea647c846378cac6"
+        },
+        {
+          "file": "variants/ckpt_mixedC_s226/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "24000ec244e8e8f985be4798721b0083bc6055eb87e1042d7672590316337b0d"
+        },
+        {
+          "file": "variants/ckpt_v8_r2_ep1/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "d2655c274327d7455751c0b8038f13a137a78ecea683ba6c5fa1fe30542e6296"
+        },
+        {
+          "file": "variants/ckpt_v8_sft_ep1/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "9f5e600af99bd57481d78f3f195a3099bb42768ab6eef640979dbcdc10b1adcc"
+        },
+        {
+          "file": "adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "1d8d9ef4bd514750d63fb6fd5b943c75e031622b7c8dbca51ef12e347796f2e6"
+        },
+        {
+          "file": "variants/ckpt_mixedC_s226/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "2b0e4e216e4f14335fd8a84652381dc1e6b71ce94f28bc7b8d705117144b4936"
+        },
+        {
+          "file": "variants/ckpt_v8_r2_ep1/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "fd8646fc0a4ca711942390a55d1b5dab6e632e7682865c3c1358469999b7b718"
+        },
+        {
+          "file": "variants/ckpt_v8_sft_ep1/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "1ee5a438dc3bc80339c2e9fb180d46af6c5bf9f4b3a1a638a3f458eb7ac3e033"
+        }
+      ]
+    },
+    "4b": {
+      "url": "https://huggingface.co/lougic/Xiaozhuang-4B-V14-LoRA",
+      "public": true,
+      "tag": "v14-epoch3",
+      "commit": "e1b6fcd25420916ba14c4a9bf9c03d4266385210",
+      "files": [
+        {
+          "file": "BASE_LICENSE.txt",
+          "bytes": 11343,
+          "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+        },
+        {
+          "file": "WEIGHTS.sha256",
+          "bytes": 178,
+          "sha256": "c892a5706a5e20bc647d390d28e9088f712b0c0a3454558258e76b486e218c2f"
+        },
+        {
+          "file": "adapter_config.json",
+          "bytes": 1207,
+          "sha256": "9b9db0905ca88e81024920ddd4e9d8fba32469980632b26793a3ac393ab01542"
+        },
+        {
+          "file": "README.md",
+          "bytes": 3807,
+          "sha256": "f89ff09a1eba8d8a1ee31afc4e14543d07aa3de50e5d97426b249939065efa8d"
+        },
+        {
+          "file": "adapter_model.safetensors",
+          "bytes": 66126768,
+          "sha256": "bc71c62aa5cb169beb1e32486acb7d146f8fe2f0d02b788f1ba9f477ada1e1d0"
+        }
+      ]
+    }
+  },
+  "research": {
+    "pure": {
+      "url": "https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-BF16",
+      "public": true,
+      "tag": "kd234-pure",
+      "commit": "a8f81cba8c87be5e1bd97b9dbaca1db56a5dfacc",
+      "files": [
+        {
+          "file": "LICENSE",
+          "bytes": 11343,
+          "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32"
+        },
+        {
+          "file": "NOTICE.md",
+          "bytes": 2283,
+          "sha256": "dbf0629a6e0113badd7b9925fd74e91af10ad2f4c78c44fff912dde4b5598eb9"
+        },
+        {
+          "file": "README.md",
+          "bytes": 8175,
+          "sha256": "9da4cc3c87ef9b669c84236672fac5ac53ea49dccc5bd6bc3ff9ca824b35e477"
+        },
+        {
+          "file": "WEIGHTS.sha256",
+          "bytes": 2178,
+          "sha256": "48e05714531636b6375525865ce68193231cc19f64df8371742c0ab3eecfee95"
+        },
+        {
+          "file": "config.json",
+          "bytes": 2302,
+          "sha256": "5293d607026fb4dfca903fcf52679534509ca91f85a615d23bfbe4431808954a"
+        },
+        {
+          "file": "examples.json",
+          "bytes": 1706,
+          "sha256": "948f7e5b5a4546039329bee41006687f5c6facaa35a43361a488f3c0b081f1a3"
+        },
+        {
+          "file": "generate.py",
+          "bytes": 2579,
+          "sha256": "d830521f355b803ecdf22073fa11d16d9de28bd16930b187070318041f3fd164"
+        },
+        {
+          "file": "merges.txt",
+          "bytes": 3353259,
+          "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d"
+        },
+        {
+          "file": "model-00001-of-00022.safetensors",
+          "bytes": 1487603464,
+          "sha256": "aca4f64b3886aa8db6f9c55dbcd0aa1fffb1e6b9fbe5c7e5b0f249a7182e8181"
+        },
+        {
+          "file": "model-00002-of-00022.safetensors",
+          "bytes": 1601611792,
+          "sha256": "264dfc19871a4f95e2262ad84f77a13a41d316081ca1486c963f71bf4b57eeb9"
+        },
+        {
+          "file": "model-00003-of-00022.safetensors",
+          "bytes": 1373403448,
+          "sha256": "cd3f55805baa622100fd9872949bac45434fad01a803c159fd15bb9796ad7226"
+        },
+        {
+          "file": "model-00004-of-00022.safetensors",
+          "bytes": 1343321248,
+          "sha256": "3a88192727b49162b5cd4865cdb3384409f516da4cb6163c0c9556d61d3246e7"
+        },
+        {
+          "file": "model-00005-of-00022.safetensors",
+          "bytes": 1356231560,
+          "sha256": "e3942e481e041e71d26b86c860094cb4ca11aeaed86ce0e7da8d750f053b6870"
+        },
+        {
+          "file": "model-00006-of-00022.safetensors",
+          "bytes": 1343321208,
+          "sha256": "e29f86a8f0a664eb03a5c0e12066657cda0fdf7271f9ce8ec22fe3c353fbeb6f"
+        },
+        {
+          "file": "model-00007-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "299235be8c9b419ea888a74aa0bcf432c68e439544a72124f23843b1eef8587f"
+        },
+        {
+          "file": "model-00008-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "70fa7c9a1323412724466e6daa8809792613456c6d8164160889dad6cda15735"
+        },
+        {
+          "file": "model-00009-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "76faccd4e212a7460615ea72d61177aee9e67e0d4fca699be4ee3557dcb658ba"
+        },
+        {
+          "file": "model-00010-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "63c3bb261aba4c3cee15a91f3eab0bb05851588df912eff08775c4d024ec3399"
+        },
+        {
+          "file": "model-00011-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "7af3f16cc4e20908afcabf2adb110b7ae7d652191f4b48d4d74d05ae59b1730d"
+        },
+        {
+          "file": "model-00012-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "9ccb22048b5c29ccf46ac853c4e9f2f0bfe5b6f2a2f4ca430b0cda8671c5d7a1"
+        },
+        {
+          "file": "model-00013-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "297ec4e8e8f5a05b1b377d6c3554bc517ffbc7dee00038487ef03db36dd69b3e"
+        },
+        {
+          "file": "model-00014-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "affd915dd546128f80b2cb640cfc64a7dca40fa3848006c029fe46a0d5c1fca2"
+        },
+        {
+          "file": "model-00015-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "1eb7ff56e5f25c8a11c26759fc5378e47c9c91e5491c52b001cefd0348432cae"
+        },
+        {
+          "file": "model-00016-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "e0eabdb866f410e87ecd813d9386daac01fdc227b02d12b492aa17bb467d6c0e"
+        },
+        {
+          "file": "model-00017-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "13cfca271614422c0136e22d3e2526ebc82fb3bdaff06bf23f3f4edbee36f6ed"
+        },
+        {
+          "file": "model-00018-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "fa0a8a68cf3a842748995676b97dd2051d7077628f8226a52c8e2386a8eaceb6"
+        },
+        {
+          "file": "model-00019-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "8bff940af0abf770c33367f5e99bd1efca8feb0a1ecedb39ec90d7d4da8d96d4"
+        },
+        {
+          "file": "model-00020-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "3a71bf55799ecfb8fa4455d66f74071569f047304e8830c9ac1af727c4d5c4ec"
+        },
+        {
+          "file": "model-00021-of-00022.safetensors",
+          "bytes": 610288688,
+          "sha256": "b3bf26aa4d462d0ed497268705d9a93865e41f98973c133c1b3e698b94f68dfc"
+        },
+        {
+          "file": "model-00022-of-00022.safetensors",
+          "bytes": 1017118848,
+          "sha256": "fd4ad05df286921e256f736275b2fbf2cd65eec6b6e1d4fcdfaebbedd6b509e9"
+        },
+        {
+          "file": "model.safetensors.index.json",
+          "bytes": 59300,
+          "sha256": "961d1017235b0b0364f4865dacc87f7cbf144df77cb236702bc9917cd31eaa6b"
+        },
+        {
+          "file": "prompt.json",
+          "bytes": 703,
+          "sha256": "523404cf159927a86531fc7c68c070c689fbb74028a192f960611bd7435b1aa8"
+        },
+        {
+          "file": "tokenizer.json",
+          "bytes": 12807196,
+          "sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 16713,
+          "sha256": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c"
+        },
+        {
+          "file": "verify.py",
+          "bytes": 2559,
+          "sha256": "3322d54e6a06483f620992d30ff70e75fdfcc0edec514a36963af105f9ef0d99"
+        },
+        {
+          "file": "vocab.json",
+          "bytes": 6722759,
+          "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+        }
+      ]
+    },
+    "mixed": {
+      "url": "https://huggingface.co/lougic/Xiaozhuang-14.51B-HybridKD-BF16",
+      "public": true,
+      "tag": "kd234-hybrid",
+      "commit": "211e2b31c2edc1e69449637f7070ac93d8f02bca",
+      "files": [
+        {
+          "file": "LICENSE",
+          "bytes": 11343,
+          "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32"
+        },
+        {
+          "file": "NOTICE.md",
+          "bytes": 2352,
+          "sha256": "5e5cb76312d8ec029e59f69d91e3cde26a85a5264cc57706a32004c7b34dc744"
+        },
+        {
+          "file": "README.md",
+          "bytes": 8261,
+          "sha256": "f09d00958282d5cf070a56ec0c69c16619f2afb61dc37de57c7d979532dacf31"
+        },
+        {
+          "file": "WEIGHTS.sha256",
+          "bytes": 2178,
+          "sha256": "55f2f28eeec551fac0e48f95dae3336480cb7d0debcaa1792dd5cb2b6db524a1"
+        },
+        {
+          "file": "config.json",
+          "bytes": 2302,
+          "sha256": "5293d607026fb4dfca903fcf52679534509ca91f85a615d23bfbe4431808954a"
+        },
+        {
+          "file": "examples.json",
+          "bytes": 1706,
+          "sha256": "948f7e5b5a4546039329bee41006687f5c6facaa35a43361a488f3c0b081f1a3"
+        },
+        {
+          "file": "generate.py",
+          "bytes": 2579,
+          "sha256": "d830521f355b803ecdf22073fa11d16d9de28bd16930b187070318041f3fd164"
+        },
+        {
+          "file": "merges.txt",
+          "bytes": 3353259,
+          "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d"
+        },
+        {
+          "file": "model-00001-of-00022.safetensors",
+          "bytes": 1487603464,
+          "sha256": "5650859c0f8ba7ad4c4de27a52ef1f10a6bac2ded783872938fb7c9563e18c9f"
+        },
+        {
+          "file": "model-00002-of-00022.safetensors",
+          "bytes": 1601611792,
+          "sha256": "a57c18c6dae8975d1f7ff2fc0784f92ae1fa3b2b2462544b07de8342fc28d4f3"
+        },
+        {
+          "file": "model-00003-of-00022.safetensors",
+          "bytes": 1373403448,
+          "sha256": "7ff4aa542b169901985e61b7ce8453a1a3ba8aba514224ae9f70713f10945274"
+        },
+        {
+          "file": "model-00004-of-00022.safetensors",
+          "bytes": 1343321248,
+          "sha256": "674b4a1ddf978a2b2dd67390ef3e1541d7b2ccce04d381e91ba827121c631304"
+        },
+        {
+          "file": "model-00005-of-00022.safetensors",
+          "bytes": 1356231560,
+          "sha256": "f265951b8f3784b7bcfb081573be49406cc3b8facf07ff977e19bf006aeffde4"
+        },
+        {
+          "file": "model-00006-of-00022.safetensors",
+          "bytes": 1343321208,
+          "sha256": "382c63bb96c307d91b7dd18d61994a415545ad7ea1812158ed6f7b073a3d8f47"
+        },
+        {
+          "file": "model-00007-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "ba631af4a253883c2031cc79700be0570a677f368858236232661f43568ecfcd"
+        },
+        {
+          "file": "model-00008-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "9f9f22c4b58fd78d6b6ae8f076aa5c072d991c7c801216dc9cb93458f79fffcd"
+        },
+        {
+          "file": "model-00009-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "f26d67d9321ec9c93a53a6eae5658cdcd124c89612e03e50b19fc29fc6543bf2"
+        },
+        {
+          "file": "model-00010-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "e27ced2290db212bced394ef7b3fe585837350cd66aa1a24bcf761f55b86d072"
+        },
+        {
+          "file": "model-00011-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "41ce5274c9747d6b53e6146a1aed3382b097ba5f84cd024a3bc9f9f428588fea"
+        },
+        {
+          "file": "model-00012-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "e411d703fbd457dc7a539fb33224f03f1b60abd145e9f4d2beca180b958aedb3"
+        },
+        {
+          "file": "model-00013-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "1a13bb781f4fdc34ef52e58db4d9e0a735cbe52c7756292ce6d0ee3bac6a98eb"
+        },
+        {
+          "file": "model-00014-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "a21d7af33575224b9c271d85604a458dec9f7c6c09bc34221895fb3808306c2d"
+        },
+        {
+          "file": "model-00015-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "4a0e3d0fc21cd8f4d59647864e776f56849afb786299305a6dbdf5aebb7ffa13"
+        },
+        {
+          "file": "model-00016-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "1c56b64487d4658fe7f23984638d5a6b678e4867afb182700d7a74ccfb9896d7"
+        },
+        {
+          "file": "model-00017-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "0ecff9974cd63e0e012cab80c27126960fca878ded8ec967d40a206885477d1a"
+        },
+        {
+          "file": "model-00018-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "148a37407fb276a0579c2ba35570d5e655b60589b66ec2c32c9ae281287101f9"
+        },
+        {
+          "file": "model-00019-of-00022.safetensors",
+          "bytes": 1356231592,
+          "sha256": "beafbfcd79dfa93c32299eb64b05bd79b004ea74d20f084698b8059c54ad4395"
+        },
+        {
+          "file": "model-00020-of-00022.safetensors",
+          "bytes": 1343321280,
+          "sha256": "930fafbfbcce201bf0d05169b9335da84e9f0f94242b37ce722bebcb207c92c9"
+        },
+        {
+          "file": "model-00021-of-00022.safetensors",
+          "bytes": 610288688,
+          "sha256": "6b65ee87d8684a839d0cfe67df1a2ebaffc887c86654481eeea247a3cfc1af43"
+        },
+        {
+          "file": "model-00022-of-00022.safetensors",
+          "bytes": 1017118848,
+          "sha256": "e37af3850093c0b4a4f7c34707ef448234ee1d808728fb9b36ce862d774fc808"
+        },
+        {
+          "file": "model.safetensors.index.json",
+          "bytes": 59300,
+          "sha256": "961d1017235b0b0364f4865dacc87f7cbf144df77cb236702bc9917cd31eaa6b"
+        },
+        {
+          "file": "prompt.json",
+          "bytes": 703,
+          "sha256": "523404cf159927a86531fc7c68c070c689fbb74028a192f960611bd7435b1aa8"
+        },
+        {
+          "file": "tokenizer.json",
+          "bytes": 12807196,
+          "sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 16713,
+          "sha256": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c"
+        },
+        {
+          "file": "verify.py",
+          "bytes": 2559,
+          "sha256": "3322d54e6a06483f620992d30ff70e75fdfcc0edec514a36963af105f9ef0d99"
+        },
+        {
+          "file": "vocab.json",
+          "bytes": 6722759,
+          "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+        }
+      ]
+    },
+    "q3": {
+      "url": "https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Q3_K_S-GGUF",
+      "public": true,
+      "tag": "q3-246",
+      "commit": "e6b698afab13b429c3f8a8ca5e1b87d556eefe8f",
+      "files": [
+        {
+          "file": "LICENSE",
+          "bytes": 11343,
+          "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32"
+        },
+        {
+          "file": "NOTICE.md",
+          "bytes": 2317,
+          "sha256": "b01fa1af02d9295d0f56205b20d527010e761eddd622452be21f91dfdd4ae521"
+        },
+        {
+          "file": "README.md",
+          "bytes": 5845,
+          "sha256": "7de5f54759de61a21a26c506cb3b58983adb8b8cb059261dcf80057b2c29ea2d"
+        },
+        {
+          "file": "WEIGHTS.sha256",
+          "bytes": 103,
+          "sha256": "5140ab50641ad954d2868e0421c62c443fbf4cc9b91bf1ee1670f11aacafbe22"
+        },
+        {
+          "file": "Xiaozhuang-14.51B-PureKD-Q3_K_S.gguf",
+          "bytes": 6479016224,
+          "sha256": "7db3ce2d1a75374d4279eda143ffcf89b2bb27a4a29d41ffffba8d570b6b0444"
+        },
+        {
+          "file": "examples.json",
+          "bytes": 1706,
+          "sha256": "948f7e5b5a4546039329bee41006687f5c6facaa35a43361a488f3c0b081f1a3"
+        },
+        {
+          "file": "prompt.json",
+          "bytes": 703,
+          "sha256": "523404cf159927a86531fc7c68c070c689fbb74028a192f960611bd7435b1aa8"
+        },
+        {
+          "file": "run_gguf.py",
+          "bytes": 3251,
+          "sha256": "85018c4ae26aa409b46b505e9270b9290ea3f9393f1ee9cc367b19c0819f1bde"
+        }
+      ]
+    },
+    "dpo": {
+      "url": "https://huggingface.co/lougic/Xiaozhuang-35B-DPO-Checkpoints",
+      "public": true,
+      "tag": "dpo-170-187",
+      "commit": "f81ded30e0aab182d0df69c5a6b2dc2637f85e4f",
+      "files": [
+        {
+          "file": "BASE_LICENSE.txt",
+          "bytes": 11343,
+          "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32"
+        },
+        {
+          "file": "README.md",
+          "bytes": 4516,
+          "sha256": "cebfdf12289c10b392c6a36ee9fa0edb4f9a29adb532637cdc757bf8ccc545e3"
+        },
+        {
+          "file": "WEIGHTS.sha256",
+          "bytes": 403,
+          "sha256": "eb61d4fc8d84a23bcc7381d73794ac860759c64d8db04c3c6547b9cf24f491c6"
+        },
+        {
+          "file": "check.py",
+          "bytes": 941,
+          "sha256": "52c4d436720dd5c44bfd75ec8734ce2e1e0038be133885aa3a12a3ee7931793a"
+        },
+        {
+          "file": "dpo170/adapter_config.json",
+          "bytes": 1209,
+          "sha256": "fe0679802b80c8a0e88f8ed4cb7f51927ee9d07f57ef4faca49053a002192415"
+        },
+        {
+          "file": "dpo170/adapter_model.safetensors",
+          "bytes": 228101568,
+          "sha256": "94dfcfd8b6dbf7d54bc9a6532dc4ac6c2abd48370d03b93f59f5d68e2bd79087"
+        },
+        {
+          "file": "dpo184/adapter_config.json",
+          "bytes": 1209,
+          "sha256": "fe0679802b80c8a0e88f8ed4cb7f51927ee9d07f57ef4faca49053a002192415"
+        },
+        {
+          "file": "dpo184/adapter_model.safetensors",
+          "bytes": 228101568,
+          "sha256": "d01644eaccaf9d6327ec107362a2a01209f774caff8a398e5c0f5c3a13e52c01"
+        },
+        {
+          "file": "dpo187-step55/adapter_config.json",
+          "bytes": 1209,
+          "sha256": "fe0679802b80c8a0e88f8ed4cb7f51927ee9d07f57ef4faca49053a002192415"
+        },
+        {
+          "file": "dpo187-step55/adapter_model.safetensors",
+          "bytes": 228101568,
+          "sha256": "7fdad61d10892fd556cb91c63a27198e85635581825481495dc15dc5a0e28a57"
+        },
+        {
+          "file": "dpo187/adapter_config.json",
+          "bytes": 1209,
+          "sha256": "fe0679802b80c8a0e88f8ed4cb7f51927ee9d07f57ef4faca49053a002192415"
+        },
+        {
+          "file": "dpo187/adapter_model.safetensors",
+          "bytes": 228101568,
+          "sha256": "2e1abeefc44e27de411fc584a3320771aa8ffc9532c29cecfd24b36b252b86b8"
+        },
+        {
+          "file": "training.csv",
+          "bytes": 96977,
+          "sha256": "79b79b9f0e5741c50dc30caff5302c02448f97b5fda90b7b3be541d48a99f6a1"
+        }
+      ]
+    },
+    "writer": {
+      "url": "https://huggingface.co/lougic/Xiaozhuang-8B-Writer-v8-Checkpoints",
+      "public": true,
+      "tag": "v8-abc",
+      "commit": "2b3748adf265549d7a381496ec993d0540abf70f",
+      "files": [
+        {
+          "file": "BASE_LICENSE.txt",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "file": "README.md",
+          "bytes": 4178,
+          "sha256": "0772ecee0e99382d86a722918e77c3f69e01d3227f4ccefefb3c025b571483a3"
+        },
+        {
+          "file": "WEIGHTS.sha256",
+          "bytes": 1349,
+          "sha256": "1074302b5d0377e36fc2558c9c054411828cc3e3681eb4de9e29f9f7bd38e276"
+        },
+        {
+          "file": "check.py",
+          "bytes": 941,
+          "sha256": "694396b372ce08a25291b82bfb611ee2004fadb1a8f6de38953c60754da2c6fe"
+        },
+        {
+          "file": "mixedA-s100/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "mixedA-s100/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "f26800b6f539e986a5c05d604eae5de7a8bd53212abf64c7690073b4d8687939"
+        },
+        {
+          "file": "mixedA-s200/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "mixedA-s200/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "d77befdaca8c142474b5c87a7d8d38db19ab127db77c34f0e0001988dc4d0961"
+        },
+        {
+          "file": "mixedA-s250/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "mixedA-s250/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "c7b0b560d315a0eb4e89d112a53cb398ef8a1d4a38b440218094f8fb847aadcb"
+        },
+        {
+          "file": "mixedA-s300/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "mixedA-s300/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "961aaac78f6d30242cc8a15139bbe3e7c4d94c302d7f77d39c069efc71ae7504"
+        },
+        {
+          "file": "mixedA-s50/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "mixedA-s50/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "4806a3cc4231110368e1e9cf7eb31ed570524a30e19c51055ef12644eeaee4de"
+        },
+        {
+          "file": "mixedB-s100/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "mixedB-s100/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "afd913298f601bc96975ea8f5d07a54ce315c20abf706f613eb998c5e8cac70c"
+        },
+        {
+          "file": "mixedB-s150/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "mixedB-s150/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "8022124f4a279820e7d5eb3ad38d24f6c1f20e39be0ee7a6139588dd2b6b3a78"
+        },
+        {
+          "file": "mixedB-s159/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "mixedB-s159/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "a0f7b724f3cdf95f8ed4cf1330a49de66a4d20a4261a84ac41653e606e03c7ef"
+        },
+        {
+          "file": "mixedB-s50/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "mixedB-s50/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "5f47eb01fca1255395eadadcc1c2f17f565d3e58dddc12b3fff890e344140152"
+        },
+        {
+          "file": "mixedC-s100/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "mixedC-s100/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "50ee72f067299550b096c5fa8e8d9de479cb8e4ee03f2cd11bce7220204c5304"
+        },
+        {
+          "file": "mixedC-s150/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "mixedC-s150/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "665c73a00c0618e17c2145c71580eee6a4885805117b577acaddbc35540610a5"
+        },
+        {
+          "file": "mixedC-s200/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "mixedC-s200/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "99c926d7d17c40b2972118664839eb33cd904d1056429b020ce5918afeed30e6"
+        },
+        {
+          "file": "mixedC-s50/adapter_config.json",
+          "bytes": 1198,
+          "sha256": "2f20bcfd508b960637f4972c2675bb861161641167e858d1ddd1a9ded17cd1f3"
+        },
+        {
+          "file": "mixedC-s50/adapter_model.safetensors",
+          "bytes": 349243752,
+          "sha256": "033064f00b90cb2dec7bb0389e3213cf0762523da614acf8114c9b90ec7e80c0"
+        }
+      ]
+    }
+  }
+}

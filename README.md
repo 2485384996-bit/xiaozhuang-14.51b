@@ -1,6 +1,6 @@
 # 小庄 14.51B · PureKD Mix291
 
-[English](README.en.md) · [完整技术报告](REPORT.md) · [实验索引](EXPERIMENTS.md) · [逐张量清单](tensors.csv) · [复算](recompute.py) · [逐层专家图与模型下载](https://2485384996-bit.github.io/xiaozhuang-14.51b/) · [权重与模型卡](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF)
+[English](README.en.md) · [完整技术报告](REPORT.md) · [实验索引](EXPERIMENTS.md) · [逐张量清单](tensors.csv) · [复算](recompute.py) · [逐层专家图与模型下载](https://2485384996-bit.github.io/xiaozhuang-14.51b/) · [权重与模型卡](https://huggingface.co/lougic/Xiaozhuang-14.51B-PureKD-Mix291-GGUF) · [下载与中间版本](CHECKPOINTS.md)
 
 **把 35B 角色模型的判断和口吻，装进一份 6.797 GiB 的 GGUF。** 小庄读入一段记忆、眼前的场景、对方发言和当轮分析，先写角色的心理，再写她愿意说出口的话。应用只展示后一段。模型本身不检索记忆，也不发送消息。
 
